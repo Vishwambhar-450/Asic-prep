@@ -12,10 +12,8 @@ This repository contains all the resources and links to project repositories tha
 ├── VLSI_Internship_Plan_Dec2026-Apr2027.xlsx
 └── modules_prac
     ├── and_gate.v
-    ├── and_gate_tb.v
-    ├── sim.vvp
-    └── wave.vcd
+    └── and_gate_tb.v
 
-2 directories, 8 files
+2 directories, 6 files
 ```
 <!-- TREE_END -->
